@@ -16,16 +16,57 @@ html{
 body{
     font-size: 16px;
 }
-.titulo{
+.title{
  text-align: center;
  font-size: var(--fuente-principal);
  color: var(--yellow);
 }
 
-.titulo span{
+.title span{
     font-size: 2rem;
 }
 
-span{
-    color:var(--grey);
+.principal-navigation {
+  background-color: var(--turquoise);
+}
+
+.principal-navigation .container {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  max-width: 90rem;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+
+.principal-navigation a {
+  display: block;
+  padding: 0.8rem 1rem;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.principal-navigation a:hover {
+  background-color: var(--yellow);
+  color: var(--black);
+}
+
+@media(min-width: 768px){
+    .principal-navigation .container{
+        justify-content: space-between;
+    }
+}
+
+
+#footer_container{
+    background-color: var(--black);
+    text-align: center;
+    padding: 0.2rem;
+}
+
+#footer--paragraph{
+    font-size: 1.5rem;
+    color: var(--white);
 }
