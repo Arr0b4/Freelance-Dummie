@@ -1,0 +1,31 @@
+:root{
+    --white:white;
+    --black:black;
+    --yellow:#ffc107;
+    --turquoise:#00bcd4;
+    --grey:#6c757d;
+
+    --fuente-principal:3.8rem;
+}
+
+html{
+    font-size: 62.5%;
+     font-family: "Average Sans", sans-serif;
+}
+
+body{
+    font-size: 16px;
+}
+.titulo{
+ text-align: center;
+ font-size: var(--fuente-principal);
+ color: var(--yellow);
+}
+
+.titulo span{
+    font-size: 2rem;
+}
+
+span{
+    color:var(--grey);
+}
