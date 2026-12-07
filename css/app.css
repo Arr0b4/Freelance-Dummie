@@ -15,6 +15,7 @@ html{
 
 body{
     font-size: 16px;
+    background-image: linear-gradient(to top, var(--grey) 0.2%, white);
 }
 .title{
  text-align: center;
@@ -52,12 +53,65 @@ body{
   background-color: var(--yellow);
   color: var(--black);
 }
-
-@media(min-width: 768px){
-    .principal-navigation .container{
-        justify-content: space-between;
-    }
+/*mobile*/
+@media (min-width: 480px) { 
+ 
 }
+
+
+/*ipad*/
+@media (min-width: 768px) { 
+   
+}
+
+
+.hero {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url("../img/bussiness.jpg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.hero__content {
+  min-height: 32rem;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  text-align: center;
+  color: var(--white);
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.hero__content h2,
+.hero__location {
+  margin: 0;
+}
+
+.hero__location {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.hero__location svg {
+  color: var(--yellow);
+}
+
+.hero__button {
+  background-color: #007586;
+  color: var(--white);
+  padding: 0.8rem 2rem;
+  border-radius: 0.4rem;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
 
 
 #footer_container{
